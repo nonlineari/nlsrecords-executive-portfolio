@@ -16,13 +16,17 @@ From the repo root (needs `ffmpeg`):
 
 ```bash
 python3 aoa/latency_pipeline.py probe --delay-ms 23
+python3 aoa/latency_pipeline.py probe --icloud-cycle
+python3 aoa/latency_pipeline.py follow
 python3 aoa/latency_pipeline.py measure analysis/aoa_clock.wav analysis/aoa_clock_delayed.wav
 python3 aoa/latency_pipeline.py align analysis/aoa_clock.wav analysis/aoa_clock_delayed.wav -o renders/aoa_aligned.flac
 ```
 
+`--icloud-cycle` times the audible clock to TheWizard’s NTM11 pipeline: **Lightning/AFC pull 12 s** (2 kHz click, USB up) then **iCloud 90 s** (1 kHz click, AFC down). `follow` waits until `download-status.json` is `phase=icloud` so the probe runs in that radio window, not on top of the USB pull.
+
 `probe` writes:
 
-- `analysis/aoa_clock.wav` — 1 kHz tick every 1 s (the audible clock)
+- `analysis/aoa_clock.wav` — Lightning click (2 kHz) at t=0, iCloud click (1 kHz) at t=12 s
 - `analysis/aoa_clock_delayed.wav` — same, delayed by `--delay-ms`
 - `analysis/aoa_latency_probe.json` — planted vs measured lag, per-stage pipeline ms
 - `renders/aoa_latency_aligned.flac` — both streams mixed after adelay

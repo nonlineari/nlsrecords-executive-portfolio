@@ -3,48 +3,68 @@
   "measured_lag_ms": 23.0,
   "abs_error_ms": 0.0,
   "aligned_mix": "renders/aoa_latency_aligned.flac",
+  "icloud_cycle": {
+    "lightning_s": 12.0,
+    "pushback_s": 90.0,
+    "fetch_s": 45.0,
+    "bar_s": 102.0,
+    "seconds": 14.0
+  },
+  "wizard_phase": "icloud",
   "masterclock": {
     "protocol": "AOA_MASTERCLOCK_v1",
     "sample_rate": 48000,
     "ffmpeg_origin": "asetpts=PTS-STARTPTS",
+    "cycle": {
+      "lightning_s": 12.0,
+      "pushback_s": 90.0,
+      "fetch_s": 45.0,
+      "bar_s": 102.0
+    },
+    "phase": "lightning",
     "ticks": [
       {
         "name": "origin",
         "ms": 0.0,
-        "note": "PTS-STARTPTS"
+        "note": "PTS-STARTPTS lightning|icloud"
+      },
+      {
+        "name": "icloud_cycle",
+        "ms": 0.045505,
+        "note": "lightning 12.0s + icloud click"
       },
       {
         "name": "generate_clock",
-        "ms": 0.03233,
+        "ms": 0.047629,
         "note": ""
       },
       {
         "name": "delay_copy",
-        "ms": 3.817157,
+        "ms": 11.640129,
         "note": ""
       },
       {
         "name": "measure",
-        "ms": 57.826815,
+        "ms": 68.972922,
         "note": ""
       },
       {
         "name": "align",
-        "ms": 656.348887,
+        "ms": 1972.247661,
         "note": ""
       },
       {
         "name": "done",
-        "ms": 721.928417,
+        "ms": 2046.601334,
         "note": ""
       }
     ]
   },
   "pipeline_ms": {
-    "generate_clock": 0.032,
-    "delay_copy": 3.785,
-    "measure": 54.01,
-    "align": 598.522,
-    "total": 721.928
+    "generate_clock": 0.048,
+    "delay_copy": 11.592,
+    "measure": 57.333,
+    "align": 1903.275,
+    "total": 2046.601
   }
 }
