@@ -1,0 +1,12 @@
+analysis/*.wav
+analysis/*.flac
+analysis/*.png
+analysis/*.mp4
+analysis/*.txt
+renders/*.flac
+renders/*.wav
+renders/*.mp4
+segments/
+__pycache__/
+*.pyc
+.DS_Store

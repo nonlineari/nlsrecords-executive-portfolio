@@ -425,11 +425,12 @@ nlsrecords-executive-portfolio/
 ```
 
 ### Next Steps
-1. Run `full_aoa_analysis.sh` for complete analysis
-2. Review portal_map.json for synchronization points
-3. Select preferred mixing method based on correlation data
-4. Export final master with embedded metadata
-5. Document findings in exclusive statement
+1. Run the latency pipeline (built-in masterclock): `python3 aoa/latency_pipeline.py probe --delay-ms 23`
+2. Run `full_aoa_analysis.sh` for complete analysis
+3. Review portal_map.json for synchronization points
+4. Select preferred mixing method based on correlation data
+5. Export final master with embedded metadata
+6. Document findings in exclusive statement
 
 ---
 

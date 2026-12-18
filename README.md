@@ -39,6 +39,7 @@ This portfolio demonstrates expertise in:
    - Temporal portal detection (Add/Del boundary mapping)
    - Spatial stereo field analysis with vectorscope
    - Multiple mixing methods (parallel, layer, quadraphonic)
+   - Runnable latency pipeline: [`aoa/latency_pipeline.py`](./aoa/README.md) (`asetpts=PTS-STARTPTS` clock, planted-delay probe, adelay align)
 
 3. **[FFT_SPECTRAL_PHASING_ANALYSIS.md](./FFT_SPECTRAL_PHASING_ANALYSIS.md)**  
    FFT and spectral phasing analysis with Whisper integration
